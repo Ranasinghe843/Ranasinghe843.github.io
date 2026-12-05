@@ -4,7 +4,7 @@ import { MarkdownModalComponent } from '../markdown-modal/markdown-modal.compone
 interface Project {
   name: string;
   description: string;
-  imageUrl: string;
+  imageUrl?: string;
   link?: string;
   markdownFile?: string;
 }

@@ -5,7 +5,7 @@
       <div
         class="bg-gray-800 p-4 rounded-md relative overflow-hidden transition duration-300 cursor-default"
         *ngFor="let project of projects"
-        [style.background-image]="'url(' + project.imageUrl + ')'"
+        [style.background-image]="project.imageUrl ? 'url(' + project.imageUrl + ')' : null"
         [ngClass]="{ 'hover:bg-opacity-80': project.markdownFile, 'cursor-pointer': project.markdownFile }"
         style="background-size: cover; background-position: center; height: 250px;"
         (mouseenter)="setHoveredProject(project)"

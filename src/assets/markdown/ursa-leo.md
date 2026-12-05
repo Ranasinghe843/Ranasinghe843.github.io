@@ -1,11 +1,11 @@
 # Software Engineering Intern
-**UrsaLeo INC** - Feb 2024 - Present
+**UrsaLeo INC** - Feb 2024 - April 2024
 
 ## Responsibilities
 
-- **NVIDIA Omniverse Toolkit**: Working with NVIDIA Omniverse Toolkit to build graphical components that interact with Digital Twins through Universal Scene Description applications.
-- **Model-View-Controller (MVC) Methodology**: Implementing the MVC methodology in NVIDIA GDN to ensure a modular and maintainable codebase.
-- **Digital Twins Interaction**: Developing and enhancing features for seamless interaction with Digital Twins, focusing on user experience and performance optimization.
+- **NVIDIA Omniverse Toolkit**: Worked with NVIDIA Omniverse Toolkit to build graphical components that interact with Digital Twins through Universal Scene Description applications.
+- **Model-View-Controller (MVC) Methodology**: Implemented the MVC methodology in NVIDIA GDN to ensure a modular and maintainable codebase.
+- **Digital Twins Interaction**: Developed and enhanced features for seamless interaction with Digital Twins, focusing on user experience and performance optimization.
 
 ## Key Projects
 
@@ -41,4 +41,4 @@
 
 ---
 
-_This document outlines my ongoing contributions and learnings as a Software Engineering Intern at UrsaLeo INC, where I am leveraging cutting-edge technologies to advance the field of Digital Twins and graphical interactions._
+_This document outlines my contributions and learnings as a Software Engineering Intern at UrsaLeo INC, where I used cutting-edge technologies to advance the field of Digital Twins and graphical interactions._

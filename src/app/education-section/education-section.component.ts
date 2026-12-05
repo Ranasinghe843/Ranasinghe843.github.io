@@ -11,7 +11,7 @@ interface Education {
   isHovered?: boolean;
 }
 
-interface Award {
+interface Patent {
   title: string;
   issuer: string;
   date: string;
@@ -48,25 +48,7 @@ export class EducationSectionComponent {
     // Add more education details as needed
   ];
 
-  @Input() awards: Award[] = [
-    {
-      title: 'Best Research Paper',
-      issuer: 'International Conference on AI',
-      date: 'June 2023',
-      description: 'Awarded for the best research paper on machine learning algorithms.',
-      markdownFile: 'assets/markdown/best-research-paper.md',
-      imageUrl: 'assets/images/award1.png'
-    },
-    {
-      title: 'Excellence in Software Development',
-      issuer: 'Tech Awards 2022',
-      date: 'December 2022',
-      description: 'Recognized for outstanding contributions to software development.',
-      markdownFile: 'assets/markdown/excellence-software.md',
-      imageUrl: 'assets/images/award2.png'
-    },
-    // Add more awards as needed
-  ];
+  @Input() patents: Patent[] = [];
 
   @ViewChild('markdownModal') markdownModal!: MarkdownModalComponent;
 

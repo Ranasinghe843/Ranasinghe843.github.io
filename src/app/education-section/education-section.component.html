@@ -14,9 +14,9 @@
         <li>
           <a
             class="text-gray-500 text-base hover:text-white cursor-pointer"
-            [class.highlighted]="activeCategory === 'awards'"
-            (click)="activeCategory = 'awards'">
-            Awards & Achievements
+            [class.highlighted]="activeCategory === 'patents'"
+            (click)="activeCategory = 'patents'">
+            Patents
           </a>
         </li>
       </ul>
@@ -43,24 +43,24 @@
         </div>
       </div>
     </div>
-    <div class="mx-auto mt-4" *ngIf="activeCategory === 'awards'">
+    <div class="mx-auto mt-4" *ngIf="activeCategory === 'patents'">
       <div
-        [ngClass]="{ 'bg-gray-900': true, 'hover:bg-gray-800': award.markdownFile, 'cursor-pointer': award.markdownFile, 'cursor-default': !award.markdownFile }"
+        [ngClass]="{ 'bg-gray-900': true, 'hover:bg-gray-800': patent.markdownFile, 'cursor-pointer': patent.markdownFile, 'cursor-default': !patent.markdownFile }"
         class="p-4 rounded-md mb-4 flex items-center relative"
-        *ngFor="let award of awards"
-        (click)="award.markdownFile ? openMarkdownModal(award.markdownFile) : null"
-        (mouseenter)="award.markdownFile ? award.isHovered = true : null"
-        (mouseleave)="award.markdownFile ? award.isHovered = false : null">
-        <div class="flex-shrink-0">
-          <img [src]="award.imageUrl" alt="{{ award.title }}" class="h-12 w-12 rounded-md">
+        *ngFor="let patent of patents"
+        (click)="patent.markdownFile ? openMarkdownModal(patent.markdownFile) : null"
+        (mouseenter)="patent.markdownFile ? patent.isHovered = true : null"
+        (mouseleave)="patent.markdownFile ? patent.isHovered = false : null">
+        <div class="flex-shrink-0" *ngIf="patent.imageUrl">
+          <img [src]="patent.imageUrl" alt="{{ patent.title }}" class="h-12 w-12 rounded-md">
         </div>
         <div class="ml-4 text-justify">
-          <h3 class="text-xl font-semibold mb-2">{{ award.title }}</h3>
-          <p class="text-base mb-2">{{ award.issuer }} - {{ award.date }}</p>
-          <p class="text-base" [innerHTML]="award.description"></p>
+          <h3 class="text-xl font-semibold mb-2">{{ patent.title }}</h3>
+          <p class="text-base mb-2">{{ patent.issuer }} - {{ patent.date }}</p>
+          <p class="text-base" [innerHTML]="patent.description"></p>
         </div>
         <div class="absolute inset-0 flex items-center justify-center bg-gray-900 bg-opacity-90 text-white"
-          *ngIf="award.isHovered">
+          *ngIf="patent.isHovered">
           <h3 class="text-xl font-semibold">Show More</h3>
         </div>
       </div>
