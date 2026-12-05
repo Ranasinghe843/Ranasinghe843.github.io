@@ -1,11 +1,43 @@
 {
   "about": {
-    "description": "Hey, I am a Master’s student in Computer Engineering, currently strengthening my foundation in hardware design and systems. During my undergraduate studies, I concentrated on software development and machine learning, and toward the end of my degree, I shifted my focus toward controls and robotics—an intersection that allows me to combine both software expertise and hardware knowledge.<br><br>Outside of academics, I enjoy working on independent projects that broaden my technical skills. I also pursue personal interests such as coin collecting and language learning, which reflect my curiosity and commitment to continuous growth.<br><br>Right now, I am looking to get an industrial experience focused on the hardware side and therefore I am looking for a Summer/Fall internship",
+    "description": "Hey, I am a Master’s student in Computer Engineering at Purdue University, focusing on digital design and verification. My background in software engineering and robot design gave me a strong base in hardware/software co-design, which I am now extending into hardware engineering through coursework and Purdue’s System on Chip Extension Technologies (SoCET).<br><br>Outside of academics, I enjoy working on independent projects that broaden my technical skills. I also pursue personal interests such as coin collecting and language learning, which reflect my curiosity and commitment to continuous growth.<br><br>I am looking for full-time roles in the semiconductor space starting June 2027, in areas such as AI hardware, computer architecture, SoC design and verification, and FPGA development.",
     "linkedin": "https://www.linkedin.com/in/sxmithr/",
     "github": "https://github.com/Ranasinghe843",
-    "resume": "assets/Resume.pdf"
+    "resume": "assets/cv.pdf"
   },
   "projects": [
+    {
+      "name": "Systolic Array Design & Verification",
+      "description": "Ongoing: a parameterized N x N systolic array in SystemVerilog with an AXI-Stream interface, verified with a UVM testbench against a C++ golden model."
+    },
+    {
+      "name": "Waiting Instruction Buffer & Victim Cache",
+      "description": "Ongoing: co-implemented a Waiting Instruction Buffer in gem5 (up to 7.7% speedup on SPEC 2017) and now building a victim cache."
+    },
+    {
+      "name": "C-like Compiler for RISC-V",
+      "description": "Ongoing: an end-to-end compiler with an ANTLR front end, type checking, three-address-code IR and register allocation."
+    },
+    {
+      "name": "Pipelined 8-bit Booth Multiplier",
+      "description": "Ongoing: a radix-4 Booth, Wallace tree multiplier being taken from schematic to full-custom layout and verification."
+    },
+    {
+      "name": "RTL-to-Logic Flow & Formal Equivalence",
+      "description": "Synthesis, static timing analysis and logic equivalence checking using Yosys, OpenSTA and Skywater 130nm libraries."
+    },
+    {
+      "name": "Multi-Core RISC-V Processor",
+      "description": "A 5-stage pipelined dual-core CPU in SystemVerilog with snooping-based MSI cache coherence."
+    },
+    {
+      "name": "USB Full-Speed Bulk Transfer Endpoint",
+      "description": "Designed and verified a USB bulk transfer module as an AHB SoC peripheral, using SystemVerilog Assertions."
+    },
+    {
+      "name": "Real-Time Streaming over FreeRTOS",
+      "description": "Low-latency video and two-way audio streaming on an ESP32-CAM, using FreeRTOS, I2S and JTAG debugging."
+    },
     {
       "name": "Robot Cello - VIP",
       "description": "I set up a gazebo simulation environment for a robot arm to play the cello using ROS2 and MoveIt2 and then built a position controller for the arm to follow published end effector trajectories. I then processed Mocap data of a human playing the cello to generate the trajectories for the robot arm to follow.",
@@ -51,6 +83,14 @@
   ],
   "experiences": [
     {
+      "position": "Project Lead - AI Hardware",
+      "company": "Purdue SoCET",
+      "duration": "Aug 2026 - Present",
+      "category": "campus",
+      "logoUrl": "assets/images/socet.jpeg",
+      "description": "I lead 8 students across two workstreams on Atalla, SoCET's in-house AI accelerator: scaling inference to a multi-core architecture (targeting 2x throughput) and extending the design to support training, including taking the vector core from bf16-only to FP32 in SystemVerilog."
+    },
+    {
       "position": "Graduate Teaching Assistant",
       "company": "Vertically Integrated Projects",
       "duration": "Jan 2025 - Present",
@@ -68,13 +108,13 @@
       "description": "I worked with NVIDIA Omniverse Toolkit to build the graphical components to interact with Digital Twins through Universal Scene Description applications. I built on the Model-View-Controller methodology in NVIDIA GDN"
     },
     {
-      "position": "Machine Learning Intern",
+      "position": "Agentic Workflow Intern & Full Stack Intern",
       "company": "KAYA Global",
-      "duration": "May 2023 - Dec 2023",
+      "duration": "May 2023 - Dec 2023, Jun 2026 - Aug 2026",
       "category": "industrial",
       "markdownFile": "assets/markdown/kaya.md",
       "logoUrl": "assets/images/kaya.png",
-      "description": "I worked on various ML concepts along with full stack development in the FERN stack of Firebase, Express, React and Node. Right now I am integrating a custom Llama2 model with a Vector DB through LangChain for help and context through a chatbot. I set up several CI/CD pipelines with Kubernetes Engine in GCP to publish apps and python services and configured services using Pub-Sub and Cloud Functions to transcribe and extract contexts through public LLMs."
+      "description": "Across two internships, I built a speech transcription and context-extraction platform with LangChain and GCP Cloud Functions, along with a REST API and React components. I later deployed a multi-agent workflow integrated with Jira that eliminated 70% of manual triage overhead for support requests."
     },
     {
       "position": "Undergraduate Research Assistant",
@@ -96,14 +136,33 @@
   ],
   "skills": [
     { "name": "Python", "url": "https://www.svgrepo.com/show/452091/python.svg" },
-    { "name": "C Language", "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/C_Programming_Language.svg" },
     { "name": "C++", "url": "https://cdn.worldvectorlogo.com/logos/c.svg" },
+    { "name": "C Language", "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/C_Programming_Language.svg" },
+    { "name": "SystemVerilog", "url": "https://www.svgrepo.com/show/374163/verilog.svg" },
+    { "name": "UVM", "url": "assets/images/skills/uvm.svg" },
+    { "name": "SystemVerilog Assertions", "url": "assets/images/skills/sva.svg" },
+    { "name": "Static Timing Analysis", "url": "assets/images/skills/sta.svg" },
+    { "name": "AMBA", "url": "assets/images/skills/axi.svg" },
+    { "name": "RISC-V", "url": "assets/images/skills/riscv.svg" },
+    { "name": "Vivado", "url": "assets/images/skills/vivado.svg" },
+    { "name": "Cadence Virtuoso", "url": "assets/images/skills/virtuoso.svg" },
+    { "name": "Autodesk EAGLE", "url": "assets/images/skills/eagle.svg" },
+    { "name": "TCL", "url": "assets/images/skills/tcl.svg" },
+    { "name": "Assembly", "url": "assets/images/skills/assembly.svg" },
+    { "name": "Bash", "url": "assets/images/skills/bash.svg" },
+    { "name": "ESP-IDF", "url": "assets/images/skills/esp-idf.svg" },
+    { "name": "FreeRTOS", "url": "assets/images/skills/freertos.svg" },
+    { "name": "Git", "url": "assets/images/skills/git.svg" },
+    { "name": "CMake", "url": "assets/images/skills/cmake.svg" },
+    { "name": "LangChain", "url": "assets/images/skills/langchain.svg" },
+    { "name": "Claude Code", "url": "assets/images/skills/claude.svg" },
     { "name": "GitHub", "url": "https://www.svgrepo.com/show/512317/github-142.svg" },
+    { "name": "Docker", "url": "https://www.svgrepo.com/show/452192/docker.svg" },
+    { "name": "Jira", "url": "https://www.svgrepo.com/show/353935/jira.svg" },
     { "name": "ROS2", "url": "assets/images/ros2.svg" },
     { "name": "Gazebo", "url": "assets/images/gazebo.svg" },
     { "name": "MATLAB", "url": "https://www.svgrepo.com/show/373830/matlab.svg" },
     { "name": "LaTeX", "url": "https://www.svgrepo.com/show/377983/latex.svg" },
-    { "name": "SystemVerilog", "url": "https://www.svgrepo.com/show/374163/verilog.svg" },
     { "name": "Linux", "url": "https://www.svgrepo.com/show/373280/linux-opened.svg" },
     { "name": "Questasim", "url": "assets/images/questasim.svg" },
     { "name": "PyTorch", "url": "https://www.svgrepo.com/show/354240/pytorch.svg" },
@@ -121,17 +180,15 @@
     { "name": "GraphQL", "url": "https://www.svgrepo.com/show/373644/graphql.svg" },
     { "name": "Node.js", "url": "https://www.svgrepo.com/show/354118/nodejs.svg" },
     { "name": "Arduino", "url": "https://www.svgrepo.com/show/353423/arduino.svg" },
-    { "name": "SQL", "url": "https://www.svgrepo.com/show/331760/sql-database-generic.svg" },
-    { "name": "Jira", "url": "https://www.svgrepo.com/show/353935/jira.svg" },
-    { "name": "Docker", "url": "https://www.svgrepo.com/show/452192/docker.svg" }
+    { "name": "SQL", "url": "https://www.svgrepo.com/show/331760/sql-database-generic.svg" }
   ],
   "educations": [
     {
       "degree": "Master of Science in Computer Engineering",
       "institution": "Purdue University",
-      "received": "Dec 2026",
-      "description": "Controls & Hardware Design Concentration<br>Teaching Assistant in ECE and Vertically Integrated Projects (VIP)",
-      "markdownFile": "assets/markdown/google-data-analytics.md",
+      "received": "Expected May 2027",
+      "description": "Digital Design & Computer Architecture Focus<br>Teaching Assistant in Vertically Integrated Projects (VIP)",
+      "markdownFile": "assets/markdown/ms-computer-engineering.md",
       "logoUrl": "https://images.squarespace-cdn.com/content/v1/623126b50d2dfb281caaafd3/1672873159780-DMNEXJD6Q07IVOXSC4QM/Purdue-University-logo.png?format=750w"
     },
     {
@@ -139,7 +196,7 @@
       "institution": "Purdue University",
       "received": "Dec 2024",
       "description": "AI/ML & Controls Concentration<br>Certificate in Entrepreneurship and Innovation",
-      "markdownFile": "assets/markdown/google-data-analytics.md",
+      "markdownFile": "assets/markdown/bs-computer-engineering.md",
       "logoUrl": "https://images.squarespace-cdn.com/content/v1/623126b50d2dfb281caaafd3/1672873159780-DMNEXJD6Q07IVOXSC4QM/Purdue-University-logo.png?format=750w"
     },
     {
@@ -150,14 +207,19 @@
       "logoUrl": "assets/images/google-coursera.png"
     }
   ],
-  "awards": [
+  "patents": [
     {
-      "title": "Best Research Paper",
-      "issuer": "International Conference on AI",
-      "date": "June 2023",
-      "description": "Awarded for the best research paper on machine learning algorithms.",
-      "markdownFile": "assets/markdown/best-research-paper.md",
-      "imageUrl": "assets/images/award1.png"
+      "title": "A wheel that includes autonomous adjustable grousers",
+      "issuer": "Sri Lanka Patent P/1/021653",
+      "date": "Oct 2023",
+      "description": "Rover wheel whose grousers extend and retract automatically through a motor-driven expanding-pulley mechanism, adapting to soil, slope and payload while moving.<br>Co-inventors: V. Landers, O. Pathirana, J. Peiris",
+      "imageUrl": "assets/images/wheel.png"
+    },
+    {
+      "title": "A fully autonomous extendable drill and method thereof",
+      "issuer": "Sri Lanka Patent P/1/021652",
+      "date": "Jul 2024",
+      "description": "Compact space exploration drill that stores short extender bits in a revolver-style gear and attaches them autonomously to reach greater depth, with iris locks that also seal out dust.<br>Co-inventors: V. Landers, O. Pathirana, J. Peiris"
     }
   ],
   "contacts": {

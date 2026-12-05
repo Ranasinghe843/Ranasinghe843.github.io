@@ -12,12 +12,12 @@ I engineered a high-performance single-page application (SPA) to serve as a cent
 
 -----
 
-### Data-Driven Architecture and Dynamic Loading
+### Data-Driven Architecture and Dynamic Rendering
 
 To ensure the portfolio is easily maintainable and scalable, I implemented a decoupled data architecture.
 
   * **JSON-Based Data Store:** Centralized all project, experience, and education details into a data.json file, allowing for content updates without modifying the application logic.
-  * **Dynamic Component Rendering:** Engineered an Angular Service to fetch and parse the JSON data, dynamically injecting it into TypeScript-based components.
+  * **Dynamic Component Rendering:** Imported the JSON data into the root component and passed it to each section through Angular input bindings.
   * **TypeScript Interfacing:** Defined strict interfaces for all data objects to ensure type safety and consistent rendering across the platform.
 
 -----
@@ -26,7 +26,7 @@ To ensure the portfolio is easily maintainable and scalable, I implemented a dec
 
 The visual identity of the site combines a minimalist professional aesthetic with high levels of interactivity using Tailwind CSS.
 
-  * **Fluid Hover Animations:** Implemented custom hover state transitions across all interactive elements, including navigation links, social icons, resume buttons, and project URLs.
+  * **Fluid Hover Animations:** Implemented custom hover state transitions across all interactive elements, including navigation links, social icons, CV button, and project URLs.
   * **Interactive Project Cards:** Developed specialized project and experience cards that utilize hover triggers to reveal linked documentation or external project links.
   * **Responsive Utility-First Styling:** Leveraged Tailwind's utility classes to build a fully responsive grid system that maintains structural integrity from mobile devices to desktop workstations.
 
@@ -45,6 +45,6 @@ The application is optimized for fast load times and reliable delivery through a
 
   * **Dynamic Project Gallery:** Interactive cards that highlight key technologies used in each engineering project.
   * **Unified Navigation:** A persistent, animated navigation bar providing a seamless transition between sections.
-  * **Resource Integration:** Direct, animated pathways to professional assets like my latest resume and GitHub repositories.
+  * **Resource Integration:** Direct, animated pathways to professional assets like my latest CV and GitHub repositories.
 
 > **Technical Expertise Applied:** Angular, TypeScript, Tailwind CSS, JSON Data Management, Responsive Web Design, Single-Page Application (SPA) Logic.
