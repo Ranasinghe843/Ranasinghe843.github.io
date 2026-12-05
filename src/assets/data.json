@@ -57,7 +57,7 @@
       "description": "The website is built using Angular and styled with Tailwind CSS to showcase off my experiences, skills and projects while giving me a learning experience of AngularJS",
       "imageUrl": "assets/images/portfolio.png",
       "markdownFile": "assets/markdown/portfolio.md",
-      "link": "https://ranasinghe843.github.io/portfolioApp"
+      "link": "https://ranasinghe843.github.io/"
     },
     {
       "name": "Custom Evaluation Board with ESP-32",

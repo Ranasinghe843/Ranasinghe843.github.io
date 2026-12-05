@@ -1,6 +1,6 @@
 # Professional Portfolio Web App – Developer and Designer
 
-**Personal Project | [Live Site](https://ranasinghe843.github.io/portfolioApp/)**
+**Personal Project | [Live Site](https://ranasinghe843.github.io/)**
 
 ### Project Overview
 
