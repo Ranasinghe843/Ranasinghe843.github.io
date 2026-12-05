@@ -86,7 +86,7 @@
       "position": "Project Lead - AI Hardware",
       "company": "Purdue SoCET",
       "duration": "Aug 2026 - Present",
-      "category": "university",
+      "category": "campus",
       "logoUrl": "assets/images/socet.jpeg",
       "description": "I lead 8 students across two workstreams on Atalla, SoCET's in-house AI accelerator: scaling inference to a multi-core architecture (targeting 2x throughput) and extending the design to support training, including taking the vector core from bf16-only to FP32 in SystemVerilog."
     },
@@ -94,7 +94,7 @@
       "position": "Graduate Teaching Assistant",
       "company": "Vertically Integrated Projects",
       "duration": "Jan 2025 - Present",
-      "category": "university",
+      "category": "campus",
       "logoUrl": "assets/images/vip.jpg",
       "description": "I support four cross-disciplinary VIP teams by handling course operations — assignment schedules, deliverable timelines, rubrics, and progress tracking — and ensuring submissions meet program standards. I also serve as the technical mentor for the RoboMaster team, advising on system integration, controls, and debugging, and reviewing designs and code to keep milestones on track."
     },
@@ -102,7 +102,7 @@
       "position": "Software Engineering Intern",
       "company": "UrsaLeo INC",
       "duration": "Feb 2024 - April 2024",
-      "category": "industry",
+      "category": "industrial",
       "markdownFile": "assets/markdown/ursa-leo.md",
       "logoUrl": "https://pbs.twimg.com/profile_images/1427249672557670405/ACurm2N8_400x400.jpg",
       "description": "I worked with NVIDIA Omniverse Toolkit to build the graphical components to interact with Digital Twins through Universal Scene Description applications. I built on the Model-View-Controller methodology in NVIDIA GDN"
@@ -111,7 +111,7 @@
       "position": "Agentic Workflow Intern & Full Stack Intern",
       "company": "KAYA Global",
       "duration": "May 2023 - Dec 2023, Jun 2026 - Aug 2026",
-      "category": "industry",
+      "category": "industrial",
       "markdownFile": "assets/markdown/kaya.md",
       "logoUrl": "assets/images/kaya.png",
       "description": "Across two internships, I built a speech transcription and context-extraction platform with LangChain and GCP Cloud Functions, along with a REST API and React components. I later deployed a multi-agent workflow integrated with Jira that eliminated 70% of manual triage overhead for support requests."
@@ -129,7 +129,7 @@
       "position": "Undergraduate Teaching Assistant",
       "company": "Purdue ECE",
       "duration": "Aug 2022 - Dec 2024",
-      "category": "university",
+      "category": "campus",
       "logoUrl": "https://engineering.purdue.edu/ECE/Communications/EFECE_V-Full-RGB.jpg",
       "description": "I supported several undergraduate course by holding regular office hours to guide students through labs and homework, designing and grading assignments and exams, and developing Python-based autograders to streamline and standardize evaluation. Improved both turnaround time and consistency in grading while providing students with timely, detailed feedback."
     }
